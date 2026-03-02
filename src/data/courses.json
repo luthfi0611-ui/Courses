@@ -1,0 +1,92 @@
+[
+  {
+    "id": "react-dasar",
+    "title": "React Dasar Sampai Mahir",
+    "description": "Belajar React dari nol hingga mampu membangun aplikasi interaktif berbasis komponen.",
+    "instructor": "Firman Azhari",
+    "duration": "4 Minggu",
+    "level": "Pemula",
+    "lessons": ["Pengenalan React", "JSX", "Komponen dan Props", "State", "Event Handling"]
+  },
+  {
+    "id": "react-router",
+    "title": "React Router Lengkap",
+    "description": "Membangun aplikasi multi halaman dengan React Router DOM.",
+    "instructor": "Muhammad Baraka Ramadhan Ass-sidiq",
+    "duration": "3 Minggu",
+    "level": "Menengah",
+    "lessons": ["SPA Concept", "BrowserRouter", "Routes", "useParams", "Nested Route"]
+  },
+  {
+    "id": "tailwind-modern",
+    "title": "Tailwind CSS Modern",
+    "description": "Membuat tampilan website modern dan responsif menggunakan Tailwind CSS.",
+    "instructor": "Muhammad Ipuy Achayruddin",
+    "duration": "2 Minggu",
+    "level": "Pemula",
+    "lessons": ["Utility Class", "Flexbox", "Grid", "Responsive", "Dark Mode"]
+  },
+  {
+    "id": "javascript-lanjutan",
+    "title": "JavaScript Lanjutan",
+    "description": "Memahami konsep lanjutan JavaScript untuk pengembangan aplikasi modern.",
+    "instructor": "Rafif Binai Angkat",
+    "duration": "5 Minggu",
+    "level": "Menengah",
+    "lessons": ["Closure", "Async Await", "Promise", "ES6+", "Module System"]
+  },
+  {
+    "id": "nodejs-dasar",
+    "title": "Node.js Dasar",
+    "description": "Belajar backend development menggunakan Node.js dan Express.",
+    "instructor": "Novriansyah",
+    "duration": "4 Minggu",
+    "level": "Pemula",
+    "lessons": ["Node Basic", "Express", "Routing", "Middleware", "REST API"]
+  },
+  {
+    "id": "mongodb",
+    "title": "Database MongoDB",
+    "description": "Mengelola database NoSQL menggunakan MongoDB.",
+    "instructor": "Zhafron Stefit",
+    "duration": "3 Minggu",
+    "level": "Menengah",
+    "lessons": ["MongoDB Intro", "CRUD", "Mongoose", "Schema", "Aggregation"]
+  },
+  {
+    "id": "fullstack-mern",
+    "title": "Fullstack MERN",
+    "description": "Membangun aplikasi fullstack dengan MongoDB, Express, React, dan Node.",
+    "instructor": "Fawwaz Abdul Fa'al",
+    "duration": "6 Minggu",
+    "level": "Lanjutan",
+    "lessons": ["Setup MERN", "Auth JWT", "API Integration", "Deployment", "Optimization"]
+  },
+  {
+    "id": "typescript",
+    "title": "TypeScript Fundamental",
+    "description": "Memahami TypeScript untuk meningkatkan kualitas kode JavaScript.",
+    "instructor": "Luthfi Novriansyah",
+    "duration": "2 Minggu",
+    "level": "Menengah",
+    "lessons": ["Type Basic", "Interface", "Generics", "Type Alias", "Integration React"]
+  },
+  {
+    "id": "nextjs",
+    "title": "Next.js Framework",
+    "description": "Membangun aplikasi React dengan fitur SSR dan SSG menggunakan Next.js.",
+    "instructor": "Luthfi Novriansyah",
+    "duration": "4 Minggu",
+    "level": "Menengah",
+    "lessons": ["Routing", "SSR", "SSG", "API Route", "Deployment"]
+  },
+  {
+    "id": "uiux-design",
+    "title": "UI/UX Design Dasar",
+    "description": "Belajar dasar-dasar desain antarmuka dan pengalaman pengguna.",
+    "instructor": "Luthfi Novriansyah",
+    "duration": "3 Minggu",
+    "level": "Pemula",
+    "lessons": ["Design Principle", "Wireframe", "Prototype", "User Flow", "Usability Testing"]
+  }
+]
