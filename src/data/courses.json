@@ -88,5 +88,1002 @@
     "duration": "3 Minggu",
     "level": "Pemula",
     "lessons": ["Design Principle", "Wireframe", "Prototype", "User Flow", "Usability Testing"]
-  }
+  },
+{
+  "id": "html-css-dasar",
+  "title": "HTML & CSS Dasar",
+  "description": "Belajar struktur dasar website menggunakan HTML dan CSS.",
+  "instructor": "Andika Pratama",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["HTML Structure", "Tag Dasar", "CSS Selector", "Box Model", "Layout"]
+},
+{
+  "id": "bootstrap",
+  "title": "Bootstrap Framework",
+  "description": "Membangun website cepat menggunakan Bootstrap.",
+  "instructor": "Rizky Firmansyah",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["Grid System", "Component", "Navbar", "Card", "Responsive"]
+},
+{
+  "id": "figma-design",
+  "title": "Figma Untuk Developer",
+  "description": "Belajar menggunakan Figma untuk desain UI modern.",
+  "instructor": "Dimas Saputra",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["Frame", "Auto Layout", "Prototype", "Export Asset", "Design System"]
+},
+{
+  "id": "react-hooks",
+  "title": "React Hooks Deep Dive",
+  "description": "Memahami Hooks lebih dalam untuk aplikasi React modern.",
+  "instructor": "Ardiansyah",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["useEffect", "useContext", "useReducer", "Custom Hook", "Optimization"]
+},
+{
+  "id": "redux",
+  "title": "State Management Redux",
+  "description": "Mengelola state global menggunakan Redux Toolkit.",
+  "instructor": "Iqbal Ramadhan",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Store", "Slice", "Action", "Thunk", "Integration"]
+},
+{
+  "id": "firebase",
+  "title": "Firebase Untuk Web App",
+  "description": "Menggunakan Firebase untuk backend instan.",
+  "instructor": "Hafiz Akbar",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Auth", "Firestore", "Hosting", "Realtime DB", "Security Rule"]
+},
+{
+  "id": "git-github",
+  "title": "Git & GitHub Mastery",
+  "description": "Belajar version control dengan Git dan GitHub.",
+  "instructor": "Yoga Pratama",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["Init Repo", "Commit", "Branch", "Merge", "Pull Request"]
+},
+{
+  "id": "express-advanced",
+  "title": "Express Advanced",
+  "description": "Membangun backend scalable dengan Express.",
+  "instructor": "Rahmat Hidayat",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Middleware", "JWT", "Validation", "Error Handling", "Security"]
+},
+{
+  "id": "api-integration",
+  "title": "API Integration Frontend",
+  "description": "Menghubungkan frontend dengan REST API.",
+  "instructor": "Bima Arya",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Fetch API", "Axios", "Async Flow", "Error Handling", "Pagination"]
+},
+{
+  "id": "web-performance",
+  "title": "Web Performance Optimization",
+  "description": "Mengoptimalkan performa website modern.",
+  "instructor": "Kevin Alfarizi",
+  "duration": "3 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Lazy Load", "Code Split", "Caching", "Compression", "Lighthouse"]
+},
+{
+  "id": "nextjs-advanced",
+  "title": "Next.js Advanced",
+  "description": "Mendalami fitur lanjutan Next.js untuk aplikasi production-ready.",
+  "instructor": "Raihan Putra",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["App Router", "Server Component", "Middleware", "Auth", "Optimization"]
+},
+{
+  "id": "react-native",
+  "title": "React Native Mobile App",
+  "description": "Membangun aplikasi mobile Android & iOS dengan React Native.",
+  "instructor": "Fikri Maulana",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Setup", "Navigation", "API Integration", "AsyncStorage", "Build APK"]
+},
+{
+  "id": "python-dasar",
+  "title": "Python Dasar",
+  "description": "Belajar pemrograman Python dari nol untuk berbagai kebutuhan.",
+  "instructor": "Bagas Prakoso",
+  "duration": "3 Minggu",
+  "level": "Pemula",
+  "lessons": ["Variable", "Loop", "Function", "List & Dict", "Mini Project"]
+},
+{
+  "id": "python-data",
+  "title": "Python untuk Data Science",
+  "description": "Mengolah dan menganalisis data menggunakan Python.",
+  "instructor": "Naufal Hidayat",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Numpy", "Pandas", "Visualization", "Cleaning Data", "Mini Project"]
+},
+{
+  "id": "machine-learning-basic",
+  "title": "Machine Learning Basic",
+  "description": "Memahami dasar machine learning dan implementasinya.",
+  "instructor": "Alvin Syahputra",
+  "duration": "6 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Supervised Learning", "Regression", "Classification", "Model Evaluation", "Deployment"]
+},
+{
+  "id": "docker-dasar",
+  "title": "Docker Untuk Developer",
+  "description": "Belajar containerization menggunakan Docker.",
+  "instructor": "Ilham Fadillah",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Dockerfile", "Image", "Container", "Docker Compose", "Deploy"]
+},
+{
+  "id": "ci-cd",
+  "title": "CI/CD Fundamental",
+  "description": "Mengotomatisasi proses build dan deployment aplikasi.",
+  "instructor": "Rendy Kurniawan",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Pipeline", "GitHub Actions", "Testing", "Deployment", "Monitoring"]
+},
+{
+  "id": "graphql",
+  "title": "GraphQL API",
+  "description": "Membangun API fleksibel menggunakan GraphQL.",
+  "instructor": "Aldo Saputra",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Schema", "Query", "Mutation", "Resolver", "Apollo Server"]
+},
+{
+  "id": "cyber-security-basic",
+  "title": "Cyber Security Basic",
+  "description": "Memahami dasar keamanan siber untuk developer.",
+  "instructor": "Reza Pratama",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["OWASP", "SQL Injection", "XSS", "Authentication", "Best Practice"]
+},
+{
+  "id": "ui-animation",
+  "title": "UI Animation Modern",
+  "description": "Membuat animasi UI interaktif untuk web modern.",
+  "instructor": "Daffa Alghifari",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["CSS Animation", "Framer Motion", "Transition", "Micro Interaction", "Performance"]
+},
+{
+  "id": "aws-cloud",
+  "title": "AWS Cloud Fundamental",
+  "description": "Memahami layanan dasar AWS untuk deployment aplikasi.",
+  "instructor": "Farhan Akbar",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["EC2", "S3", "IAM", "RDS", "Deploy App"]
+},
+{
+  "id": "linux-server",
+  "title": "Linux Server Administration",
+  "description": "Belajar mengelola server Linux untuk kebutuhan production.",
+  "instructor": "Ridwan Hakim",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["CLI Basic", "User Management", "Permission", "Service", "Nginx Setup"]
+},
+{
+  "id": "php-laravel",
+  "title": "Laravel Framework",
+  "description": "Membangun aplikasi web menggunakan Laravel.",
+  "instructor": "Ahmad Fauzan",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Routing", "Blade", "Eloquent", "Auth", "REST API"]
+},
+{
+  "id": "kotlin-android",
+  "title": "Android Kotlin Developer",
+  "description": "Membangun aplikasi Android menggunakan Kotlin.",
+  "instructor": "Rizal Maulana",
+  "duration": "6 Minggu",
+  "level": "Menengah",
+  "lessons": ["Activity", "Intent", "RecyclerView", "API Integration", "Publish App"]
+},
+{
+  "id": "flutter-basic",
+  "title": "Flutter Mobile App",
+  "description": "Membuat aplikasi mobile cross-platform menggunakan Flutter.",
+  "instructor": "Yusuf Pradana",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Widget", "State", "Navigation", "API", "Build APK"]
+},
+{
+  "id": "devops-basic",
+  "title": "DevOps Basic",
+  "description": "Memahami konsep DevOps untuk kolaborasi development dan operations.",
+  "instructor": "Aditya Nugraha",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["DevOps Culture", "CI/CD", "Docker", "Monitoring", "Automation"]
+},
+{
+  "id": "seo-web",
+  "title": "SEO Untuk Website",
+  "description": "Optimasi website agar mudah ditemukan di mesin pencari.",
+  "instructor": "Hendra Wijaya",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["On Page SEO", "Keyword", "Meta Tag", "Technical SEO", "Analytics"]
+},
+{
+  "id": "content-marketing",
+  "title": "Content Marketing Digital",
+  "description": "Strategi membuat konten digital yang menarik dan efektif.",
+  "instructor": "Nabila Rahma",
+  "duration": "3 Minggu",
+  "level": "Pemula",
+  "lessons": ["Content Strategy", "Copywriting", "Social Media", "Branding", "Campaign"]
+},
+{
+  "id": "ui-advanced",
+  "title": "Advanced UI Design",
+  "description": "Teknik desain UI modern dengan pendekatan profesional.",
+  "instructor": "Rafi Syahputra",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Design System", "Component Library", "UX Research", "Prototyping", "Testing"]
+},
+{
+  "id": "microservices",
+  "title": "Microservices Architecture",
+  "description": "Membangun arsitektur aplikasi scalable berbasis microservices.",
+  "instructor": "Rangga Pratama",
+  "duration": "6 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Service Split", "API Gateway", "Docker", "Communication", "Deployment"]
+}
+,
+{
+  "id": "vuejs-dasar",
+  "title": "Vue.js Dasar",
+  "description": "Membangun aplikasi frontend interaktif menggunakan Vue.js.",
+  "instructor": "Tegar Ananta",
+  "duration": "3 Minggu",
+  "level": "Pemula",
+  "lessons": ["Reactivity", "Directive", "Component", "Props & Emit", "Routing"]
+},
+{
+  "id": "angular-basic",
+  "title": "Angular Basic",
+  "description": "Memahami framework Angular untuk aplikasi enterprise.",
+  "instructor": "Galih Prasetyo",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Module", "Component", "Service", "Dependency Injection", "Routing"]
+},
+{
+  "id": "svelte-modern",
+  "title": "Svelte Modern Web",
+  "description": "Membuat web app cepat dan ringan menggunakan Svelte.",
+  "instructor": "Dion Saputra",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Reactive State", "Store", "Routing", "Animation", "Build"]
+},
+{
+  "id": "testing-react",
+  "title": "Testing React App",
+  "description": "Menulis unit dan integration test untuk aplikasi React.",
+  "instructor": "Fahri Maulana",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Jest", "Testing Library", "Mocking", "Integration Test", "Coverage"]
+},
+{
+  "id": "clean-code",
+  "title": "Clean Code untuk Developer",
+  "description": "Menulis kode yang rapi, scalable, dan mudah dipahami.",
+  "instructor": "Reynaldi Putra",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["Naming", "Function Design", "Refactoring", "SOLID", "Best Practice"]
+},
+{
+  "id": "design-pattern",
+  "title": "Design Pattern JavaScript",
+  "description": "Memahami pola desain untuk membangun aplikasi terstruktur.",
+  "instructor": "Arman Syah",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Singleton", "Factory", "Observer", "MVC", "Module Pattern"]
+},
+{
+  "id": "websocket-realtime",
+  "title": "Realtime App dengan WebSocket",
+  "description": "Membangun aplikasi realtime seperti chat menggunakan WebSocket.",
+  "instructor": "Nanda Pratama",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Socket.io", "Event Emit", "Room", "Realtime Chat", "Deployment"]
+},
+{
+  "id": "stripe-payment",
+  "title": "Integrasi Payment Gateway",
+  "description": "Menambahkan fitur pembayaran online ke aplikasi web.",
+  "instructor": "Iqra Maulana",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Stripe API", "Payment Flow", "Webhook", "Security", "Testing"]
+},
+{
+  "id": "web3-basic",
+  "title": "Web3 & Blockchain Basic",
+  "description": "Memahami dasar blockchain dan integrasi Web3.",
+  "instructor": "Raka Aditya",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Blockchain Intro", "Smart Contract", "Metamask", "Web3.js", "Deploy"]
+},
+{
+  "id": "ai-web",
+  "title": "Integrasi AI di Web App",
+  "description": "Menambahkan fitur AI ke dalam aplikasi web modern.",
+  "instructor": "Ilham Syahputra",
+  "duration": "5 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["AI API", "Prompting", "Chatbot", "Image AI", "Deployment"]
+}
+,
+{
+  "id": "flutter-basic",
+  "title": "Flutter Dasar",
+  "description": "Membangun aplikasi mobile cross-platform dengan Flutter.",
+  "instructor": "Rizky Alamsyah",
+  "duration": "4 Minggu",
+  "level": "Pemula",
+  "lessons": ["Dart Intro", "Widget", "Layout", "Navigation", "Build APK"]
+},
+{
+  "id": "kotlin-android",
+  "title": "Kotlin untuk Android",
+  "description": "Belajar membuat aplikasi Android modern dengan Kotlin.",
+  "instructor": "Bagas Saputra",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Activity", "Fragment", "RecyclerView", "API", "MVVM"]
+},
+{
+  "id": "swift-ios",
+  "title": "Swift iOS Development",
+  "description": "Membangun aplikasi iOS menggunakan Swift dan Xcode.",
+  "instructor": "Daffa Ramadhan",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Swift Basic", "Storyboard", "AutoLayout", "API Call", "Publish"]
+},
+{
+  "id": "docker-basic",
+  "title": "Docker untuk Developer",
+  "description": "Memahami container dan deployment menggunakan Docker.",
+  "instructor": "Ilham Nugraha",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Container", "Dockerfile", "Image", "Compose", "Deploy"]
+},
+{
+  "id": "kubernetes-intro",
+  "title": "Kubernetes Intro",
+  "description": "Belajar orchestration container menggunakan Kubernetes.",
+  "instructor": "Reza Pratama",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Pod", "Service", "Deployment", "Scaling", "Cluster"]
+},
+{
+  "id": "graphql-api",
+  "title": "Membangun API dengan GraphQL",
+  "description": "Alternatif REST API menggunakan GraphQL.",
+  "instructor": "Yoga Firmansyah",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Schema", "Resolver", "Query", "Mutation", "Integration"]
+},
+{
+  "id": "firebase-app",
+  "title": "Fullstack dengan Firebase",
+  "description": "Membangun aplikasi fullstack tanpa backend server.",
+  "instructor": "Fajar Kurniawan",
+  "duration": "3 Minggu",
+  "level": "Pemula",
+  "lessons": ["Auth", "Firestore", "Hosting", "Storage", "Deploy"]
+},
+{
+  "id": "cyber-security",
+  "title": "Dasar Cyber Security",
+  "description": "Memahami keamanan sistem dan jaringan.",
+  "instructor": "Ardiansyah Putra",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Threat", "Encryption", "Firewall", "PenTest", "Security Audit"]
+},
+{
+  "id": "figma-uiux",
+  "title": "UI/UX Design dengan Figma",
+  "description": "Merancang tampilan aplikasi yang modern dan user friendly.",
+  "instructor": "Nabila Putri",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["Wireframe", "Prototype", "Design System", "Auto Layout", "Export"]
+},
+{
+  "id": "data-science-python",
+  "title": "Data Science dengan Python",
+  "description": "Analisis data dan machine learning menggunakan Python.",
+  "instructor": "Ahmad Fauzan",
+  "duration": "6 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Pandas", "Numpy", "Visualization", "ML Intro", "Model Training"]
+}
+,
+{
+  "id": "typescript-advance",
+  "title": "TypeScript Advance",
+  "description": "Pendalaman TypeScript untuk aplikasi skala besar.",
+  "instructor": "Rafi Prakoso",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Generics", "Utility Types", "Advanced Types", "Best Practice", "Integration"]
+},
+{
+  "id": "nextjs-fullstack",
+  "title": "Next.js Fullstack",
+  "description": "Membangun aplikasi fullstack modern dengan Next.js.",
+  "instructor": "Fikri Hidayat",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Routing", "SSR", "API Route", "Auth", "Deployment"]
+},
+{
+  "id": "nuxtjs-basic",
+  "title": "Nuxt.js Basic",
+  "description": "Framework Vue untuk aplikasi SSR dan SEO friendly.",
+  "instructor": "Ridho Maulana",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Routing", "SSR", "Module", "Store", "Deploy"]
+},
+{
+  "id": "go-backend",
+  "title": "Backend dengan Golang",
+  "description": "Membangun REST API cepat dan ringan dengan Go.",
+  "instructor": "Alvin Saputra",
+  "duration": "5 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Routing", "Middleware", "Database", "JWT", "Deploy"]
+},
+{
+  "id": "laravel-api",
+  "title": "Laravel API Development",
+  "description": "Membangun REST API menggunakan Laravel.",
+  "instructor": "Hendra Wijaya",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Routing", "Controller", "Eloquent", "Auth", "Testing"]
+},
+{
+  "id": "python-automation",
+  "title": "Python Automation",
+  "description": "Mengotomatisasi pekerjaan menggunakan Python.",
+  "instructor": "Dimas Kurnia",
+  "duration": "3 Minggu",
+  "level": "Pemula",
+  "lessons": ["Scripting", "Web Scraping", "Automation", "File Handling", "Scheduling"]
+},
+{
+  "id": "unity-game-dev",
+  "title": "Game Development dengan Unity",
+  "description": "Membuat game 2D dan 3D menggunakan Unity.",
+  "instructor": "Revan Aditya",
+  "duration": "6 Minggu",
+  "level": "Menengah",
+  "lessons": ["Scene", "Physics", "Animation", "Script", "Build Game"]
+},
+{
+  "id": "devops-basic",
+  "title": "DevOps Dasar",
+  "description": "Memahami workflow DevOps dan CI/CD.",
+  "instructor": "Yoga Prasetya",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["CI/CD", "Pipeline", "Docker", "Cloud", "Monitoring"]
+},
+{
+  "id": "aws-cloud",
+  "title": "AWS Cloud Practitioner",
+  "description": "Memahami dasar layanan cloud Amazon Web Services.",
+  "instructor": "Andika Firmansyah",
+  "duration": "4 Minggu",
+  "level": "Pemula",
+  "lessons": ["EC2", "S3", "IAM", "RDS", "Cloud Concept"]
+},
+{
+  "id": "machine-learning",
+  "title": "Machine Learning Practical",
+  "description": "Implementasi machine learning untuk studi kasus nyata.",
+  "instructor": "Farhan Maulana",
+  "duration": "6 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Regression", "Classification", "Clustering", "Model Eval", "Deployment"]
+}
+,
+{
+  "id": "expressjs-api",
+  "title": "Express.js API Development",
+  "description": "Membangun REST API menggunakan Express.js.",
+  "instructor": "Rangga Saputra",
+  "duration": "3 Minggu",
+  "level": "Pemula",
+  "lessons": ["Routing", "Middleware", "CRUD", "Auth", "Deployment"]
+},
+{
+  "id": "microservices-arch",
+  "title": "Microservices Architecture",
+  "description": "Mendesain sistem scalable dengan arsitektur microservices.",
+  "instructor": "Yusuf Pratama",
+  "duration": "5 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Service Design", "API Gateway", "Message Broker", "Scaling", "Monitoring"]
+},
+{
+  "id": "postgresql-database",
+  "title": "PostgreSQL Database Mastery",
+  "description": "Mengelola dan mengoptimasi database PostgreSQL.",
+  "instructor": "Dani Firmansyah",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Query", "Index", "Join", "Optimization", "Backup"]
+},
+{
+  "id": "mongodb-basic",
+  "title": "MongoDB untuk Developer",
+  "description": "Belajar database NoSQL menggunakan MongoDB.",
+  "instructor": "Aldi Maulana",
+  "duration": "3 Minggu",
+  "level": "Pemula",
+  "lessons": ["Document", "CRUD", "Indexing", "Aggregation", "Integration"]
+},
+{
+  "id": "redis-cache",
+  "title": "Redis Caching System",
+  "description": "Meningkatkan performa aplikasi dengan Redis.",
+  "instructor": "Iqbal Ramadhan",
+  "duration": "2 Minggu",
+  "level": "Menengah",
+  "lessons": ["Cache", "Session", "Pub/Sub", "Optimization", "Integration"]
+},
+{
+  "id": "tailwind-advanced",
+  "title": "Tailwind CSS Advanced",
+  "description": "Membuat UI modern dan responsive dengan Tailwind CSS.",
+  "instructor": "Fahmi Akbar",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Responsive", "Custom Theme", "Animation", "Component", "Best Practice"]
+},
+{
+  "id": "react-native",
+  "title": "React Native Mobile App",
+  "description": "Membangun aplikasi mobile menggunakan React Native.",
+  "instructor": "Bima Prakoso",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Component", "Navigation", "API", "State", "Build App"]
+},
+{
+  "id": "system-design",
+  "title": "System Design Interview",
+  "description": "Persiapan interview dengan materi system design.",
+  "instructor": "Aditya Nugraha",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Scalability", "Load Balancer", "Database Design", "Caching", "Case Study"]
+},
+{
+  "id": "linux-server",
+  "title": "Linux Server Administration",
+  "description": "Mengelola server Linux untuk production.",
+  "instructor": "Rizal Hidayat",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["CLI", "User Management", "Service", "Security", "Deployment"]
+},
+{
+  "id": "ethical-hacking",
+  "title": "Ethical Hacking Fundamental",
+  "description": "Memahami teknik penetration testing secara legal.",
+  "instructor": "Arga Saputra",
+  "duration": "5 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Recon", "Scanning", "Exploitation", "Reporting", "Security Hardening"]
+}
+,
+{
+  "id": "csharp-dotnet",
+  "title": "C# .NET Core",
+  "description": "Membangun aplikasi backend menggunakan .NET Core.",
+  "instructor": "Kevin Pranata",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Controller", "Entity Framework", "API", "Auth", "Deploy"]
+},
+{
+  "id": "rust-basic",
+  "title": "Rust Programming Dasar",
+  "description": "Belajar bahasa Rust untuk sistem yang cepat dan aman.",
+  "instructor": "Surya Aditya",
+  "duration": "4 Minggu",
+  "level": "Pemula",
+  "lessons": ["Ownership", "Borrowing", "Struct", "Enum", "Cargo"]
+},
+{
+  "id": "scala-backend",
+  "title": "Scala Backend Development",
+  "description": "Membangun backend scalable dengan Scala.",
+  "instructor": "Rio Saputra",
+  "duration": "5 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Functional", "Akka", "API", "Concurrency", "Deploy"]
+},
+{
+  "id": "react-query",
+  "title": "React Query Mastery",
+  "description": "Manajemen server state dengan React Query.",
+  "instructor": "Fajar Nugroho",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Query", "Mutation", "Cache", "Pagination", "Best Practice"]
+},
+{
+  "id": "threejs-3d",
+  "title": "3D Web dengan Three.js",
+  "description": "Membuat animasi dan objek 3D di browser.",
+  "instructor": "Dion Prasetyo",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Scene", "Camera", "Lighting", "Animation", "Deploy"]
+},
+{
+  "id": "nestjs-backend",
+  "title": "NestJS Backend Framework",
+  "description": "Framework Node.js berbasis TypeScript untuk backend.",
+  "instructor": "Rama Wijaya",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Module", "Controller", "Service", "Guard", "Deploy"]
+},
+{
+  "id": "flutter-advance",
+  "title": "Flutter Advance",
+  "description": "Pendalaman Flutter untuk aplikasi production ready.",
+  "instructor": "Rizky Alamsyah",
+  "duration": "5 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["State Management", "Animation", "API", "Testing", "Publish"]
+},
+{
+  "id": "ai-chatbot",
+  "title": "Membangun AI Chatbot",
+  "description": "Integrasi AI untuk membuat chatbot pintar.",
+  "instructor": "Ilham Syahputra",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Prompting", "API", "Conversation Flow", "Integration", "Deploy"]
+},
+{
+  "id": "seo-web",
+  "title": "SEO untuk Web Developer",
+  "description": "Optimasi website agar mudah ditemukan di mesin pencari.",
+  "instructor": "Nabila Putri",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["Keyword", "Meta Tag", "Performance", "Analytics", "Optimization"]
+},
+{
+  "id": "ui-animation",
+  "title": "UI Animation Modern",
+  "description": "Menambahkan animasi interaktif pada UI.",
+  "instructor": "Fahmi Akbar",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Transition", "Framer Motion", "Microinteraction", "Scroll Effect", "Best Practice"]
+},
+{
+  "id": "spring-boot",
+  "title": "Spring Boot API",
+  "description": "Membangun REST API menggunakan Spring Boot.",
+  "instructor": "Andi Setiawan",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Controller", "JPA", "Security", "Testing", "Deploy"]
+},
+{
+  "id": "php-modern",
+  "title": "Modern PHP Development",
+  "description": "Pengembangan aplikasi PHP dengan standar modern.",
+  "instructor": "Hendra Wijaya",
+  "duration": "3 Minggu",
+  "level": "Pemula",
+  "lessons": ["OOP", "MVC", "Composer", "API", "Best Practice"]
+},
+{
+  "id": "react-performance",
+  "title": "Optimasi Performa React",
+  "description": "Meningkatkan performa aplikasi React.",
+  "instructor": "Fikri Hidayat",
+  "duration": "3 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Memo", "Lazy Load", "Code Split", "Profiler", "Optimization"]
+},
+{
+  "id": "graphql-advance",
+  "title": "GraphQL Advanced",
+  "description": "Pendalaman GraphQL untuk aplikasi besar.",
+  "instructor": "Yoga Firmansyah",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Subscription", "Federation", "Security", "Optimization", "Deploy"]
+},
+{
+  "id": "docker-swarm",
+  "title": "Docker Swarm",
+  "description": "Mengelola container dalam cluster menggunakan Docker Swarm.",
+  "instructor": "Ilham Nugraha",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Cluster", "Service", "Scaling", "Network", "Deploy"]
+},
+{
+  "id": "cloud-gcp",
+  "title": "Google Cloud Platform",
+  "description": "Belajar layanan cloud dari Google.",
+  "instructor": "Andika Firmansyah",
+  "duration": "4 Minggu",
+  "level": "Pemula",
+  "lessons": ["Compute", "Storage", "IAM", "Deploy", "Monitoring"]
+},
+{
+  "id": "react-hook-form",
+  "title": "React Hook Form",
+  "description": "Manajemen form modern di React.",
+  "instructor": "Fajar Nugroho",
+  "duration": "2 Minggu",
+  "level": "Menengah",
+  "lessons": ["Validation", "Register", "Controller", "Integration", "Best Practice"]
+},
+{
+  "id": "python-django",
+  "title": "Django Web Framework",
+  "description": "Membangun web app dengan Django.",
+  "instructor": "Ahmad Fauzan",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Model", "View", "Template", "Auth", "Deploy"]
+},
+{
+  "id": "flutter-firebase",
+  "title": "Flutter + Firebase",
+  "description": "Membangun mobile app realtime dengan Firebase.",
+  "instructor": "Rizky Alamsyah",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Auth", "Firestore", "Storage", "Notification", "Deploy"]
+},
+{
+  "id": "web-accessibility",
+  "title": "Web Accessibility (A11y)",
+  "description": "Membuat website yang ramah untuk semua pengguna.",
+  "instructor": "Nabila Putri",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["ARIA", "Semantic HTML", "Contrast", "Keyboard Nav", "Audit"]
+}
+,
+{
+  "id": "csharp-dotnet",
+  "title": "C# .NET Core",
+  "description": "Membangun aplikasi backend menggunakan .NET Core.",
+  "instructor": "Kevin Pranata",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Controller", "Entity Framework", "API", "Auth", "Deploy"]
+},
+{
+  "id": "rust-basic",
+  "title": "Rust Programming Dasar",
+  "description": "Belajar bahasa Rust untuk sistem yang cepat dan aman.",
+  "instructor": "Surya Aditya",
+  "duration": "4 Minggu",
+  "level": "Pemula",
+  "lessons": ["Ownership", "Borrowing", "Struct", "Enum", "Cargo"]
+},
+{
+  "id": "scala-backend",
+  "title": "Scala Backend Development",
+  "description": "Membangun backend scalable dengan Scala.",
+  "instructor": "Rio Saputra",
+  "duration": "5 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Functional", "Akka", "API", "Concurrency", "Deploy"]
+},
+{
+  "id": "react-query",
+  "title": "React Query Mastery",
+  "description": "Manajemen server state dengan React Query.",
+  "instructor": "Fajar Nugroho",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Query", "Mutation", "Cache", "Pagination", "Best Practice"]
+},
+{
+  "id": "threejs-3d",
+  "title": "3D Web dengan Three.js",
+  "description": "Membuat animasi dan objek 3D di browser.",
+  "instructor": "Dion Prasetyo",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Scene", "Camera", "Lighting", "Animation", "Deploy"]
+},
+{
+  "id": "nestjs-backend",
+  "title": "NestJS Backend Framework",
+  "description": "Framework Node.js berbasis TypeScript untuk backend.",
+  "instructor": "Rama Wijaya",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Module", "Controller", "Service", "Guard", "Deploy"]
+},
+{
+  "id": "flutter-advance",
+  "title": "Flutter Advance",
+  "description": "Pendalaman Flutter untuk aplikasi production ready.",
+  "instructor": "Rizky Alamsyah",
+  "duration": "5 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["State Management", "Animation", "API", "Testing", "Publish"]
+},
+{
+  "id": "ai-chatbot",
+  "title": "Membangun AI Chatbot",
+  "description": "Integrasi AI untuk membuat chatbot pintar.",
+  "instructor": "Ilham Syahputra",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Prompting", "API", "Conversation Flow", "Integration", "Deploy"]
+},
+{
+  "id": "seo-web",
+  "title": "SEO untuk Web Developer",
+  "description": "Optimasi website agar mudah ditemukan di mesin pencari.",
+  "instructor": "Nabila Putri",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["Keyword", "Meta Tag", "Performance", "Analytics", "Optimization"]
+},
+{
+  "id": "ui-animation",
+  "title": "UI Animation Modern",
+  "description": "Menambahkan animasi interaktif pada UI.",
+  "instructor": "Fahmi Akbar",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Transition", "Framer Motion", "Microinteraction", "Scroll Effect", "Best Practice"]
+},
+{
+  "id": "spring-boot",
+  "title": "Spring Boot API",
+  "description": "Membangun REST API menggunakan Spring Boot.",
+  "instructor": "Andi Setiawan",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Controller", "JPA", "Security", "Testing", "Deploy"]
+},
+{
+  "id": "php-modern",
+  "title": "Modern PHP Development",
+  "description": "Pengembangan aplikasi PHP dengan standar modern.",
+  "instructor": "Hendra Wijaya",
+  "duration": "3 Minggu",
+  "level": "Pemula",
+  "lessons": ["OOP", "MVC", "Composer", "API", "Best Practice"]
+},
+{
+  "id": "react-performance",
+  "title": "Optimasi Performa React",
+  "description": "Meningkatkan performa aplikasi React.",
+  "instructor": "Fikri Hidayat",
+  "duration": "3 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Memo", "Lazy Load", "Code Split", "Profiler", "Optimization"]
+},
+{
+  "id": "graphql-advance",
+  "title": "GraphQL Advanced",
+  "description": "Pendalaman GraphQL untuk aplikasi besar.",
+  "instructor": "Yoga Firmansyah",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Subscription", "Federation", "Security", "Optimization", "Deploy"]
+},
+{
+  "id": "docker-swarm",
+  "title": "Docker Swarm",
+  "description": "Mengelola container dalam cluster menggunakan Docker Swarm.",
+  "instructor": "Ilham Nugraha",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Cluster", "Service", "Scaling", "Network", "Deploy"]
+},
+{
+  "id": "cloud-gcp",
+  "title": "Google Cloud Platform",
+  "description": "Belajar layanan cloud dari Google.",
+  "instructor": "Andika Firmansyah",
+  "duration": "4 Minggu",
+  "level": "Pemula",
+  "lessons": ["Compute", "Storage", "IAM", "Deploy", "Monitoring"]
+},
+{
+  "id": "react-hook-form",
+  "title": "React Hook Form",
+  "description": "Manajemen form modern di React.",
+  "instructor": "Fajar Nugroho",
+  "duration": "2 Minggu",
+  "level": "Menengah",
+  "lessons": ["Validation", "Register", "Controller", "Integration", "Best Practice"]
+},
+{
+  "id": "python-django",
+  "title": "Django Web Framework",
+  "description": "Membangun web app dengan Django.",
+  "instructor": "Ahmad Fauzan",
+  "duration": "5 Minggu",
+  "level": "Menengah",
+  "lessons": ["Model", "View", "Template", "Auth", "Deploy"]
+},
+{
+  "id": "flutter-firebase",
+  "title": "Flutter + Firebase",
+  "description": "Membangun mobile app realtime dengan Firebase.",
+  "instructor": "Rizky Alamsyah",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Auth", "Firestore", "Storage", "Notification", "Deploy"]
+},
+{
+  "id": "web-accessibility",
+  "title": "Web Accessibility (A11y)",
+  "description": "Membuat website yang ramah untuk semua pengguna.",
+  "instructor": "Nabila Putri",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["ARIA", "Semantic HTML", "Contrast", "Keyboard Nav", "Audit"]
+}
+
 ]
