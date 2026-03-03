@@ -1085,5 +1085,187 @@
   "level": "Pemula",
   "lessons": ["ARIA", "Semantic HTML", "Contrast", "Keyboard Nav", "Audit"]
 }
+,
+{
+  "id": "electron-desktop",
+  "title": "Desktop App dengan Electron",
+  "description": "Membangun aplikasi desktop menggunakan Electron.",
+  "instructor": "Rama Wijaya",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Main Process", "Renderer", "IPC", "Packaging", "Build"]
+},
+{
+  "id": "tauri-desktop",
+  "title": "Desktop App dengan Tauri",
+  "description": "Membuat aplikasi desktop ringan berbasis web.",
+  "instructor": "Surya Aditya",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Setup", "Rust Core", "API Bridge", "Security", "Build"]
+},
+{
+  "id": "websocket-advance",
+  "title": "WebSocket Advanced",
+  "description": "Pendalaman komunikasi realtime pada web.",
+  "instructor": "Nanda Pratama",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Protocol", "Scaling", "Auth", "Optimization", "Deploy"]
+},
+{
+  "id": "stripe-subscription",
+  "title": "Stripe Subscription System",
+  "description": "Membangun sistem langganan dengan Stripe.",
+  "instructor": "Iqra Maulana",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Product", "Checkout", "Webhook", "Billing", "Testing"]
+},
+{
+  "id": "openai-integration",
+  "title": "OpenAI API Integration",
+  "description": "Mengintegrasikan AI API ke dalam aplikasi web.",
+  "instructor": "Ilham Syahputra",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["API Call", "Prompt", "Streaming", "Error Handling", "Deploy"]
+},
+{
+  "id": "firebase-advance",
+  "title": "Firebase Advanced",
+  "description": "Pendalaman fitur Firebase untuk production.",
+  "instructor": "Fajar Kurniawan",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Security Rule", "Index", "Function", "Optimization", "Monitoring"]
+},
+{
+  "id": "storybook-ui",
+  "title": "UI Development dengan Storybook",
+  "description": "Membangun dan mendokumentasikan komponen UI.",
+  "instructor": "Fahmi Akbar",
+  "duration": "2 Minggu",
+  "level": "Menengah",
+  "lessons": ["Setup", "Component", "Addon", "Docs", "Deploy"]
+},
+{
+  "id": "chakra-ui",
+  "title": "Chakra UI Framework",
+  "description": "Membangun UI cepat dengan Chakra UI.",
+  "instructor": "Fikri Hidayat",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["Theme", "Component", "Layout", "Responsive", "Best Practice"]
+},
+{
+  "id": "graphql-nest",
+  "title": "GraphQL dengan NestJS",
+  "description": "Menggabungkan GraphQL dan NestJS untuk backend modern.",
+  "instructor": "Rama Wijaya",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Schema", "Resolver", "Auth", "Optimization", "Deploy"]
+},
+{
+  "id": "web-scraping",
+  "title": "Web Scraping Practical",
+  "description": "Mengambil data website menggunakan automation script.",
+  "instructor": "Dimas Kurnia",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["HTTP Request", "Parsing", "Automation", "Data Save", "Schedule"]
+}
+,
+{
+  "id": "remix-framework",
+  "title": "Remix Framework",
+  "description": "Membangun aplikasi fullstack modern dengan Remix.",
+  "instructor": "Ridho Maulana",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Routing", "Loader", "Action", "Form Handling", "Deploy"]
+},
+{
+  "id": "qwik-framework",
+  "title": "Qwik Framework",
+  "description": "Framework ultra cepat dengan konsep resumability.",
+  "instructor": "Dion Saputra",
+  "duration": "3 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Component", "Signal", "Lazy Load", "SSR", "Optimization"]
+},
+{
+  "id": "bun-runtime",
+  "title": "Bun JavaScript Runtime",
+  "description": "Runtime modern alternatif Node.js yang super cepat.",
+  "instructor": "Surya Aditya",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["Setup", "Package Manager", "API", "Benchmark", "Deploy"]
+},
+{
+  "id": "deno-runtime",
+  "title": "Deno Runtime",
+  "description": "Runtime aman untuk JavaScript dan TypeScript.",
+  "instructor": "Rio Saputra",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Permission", "Module", "API", "Server", "Deploy"]
+},
+{
+  "id": "playwright-testing",
+  "title": "E2E Testing dengan Playwright",
+  "description": "Automasi dan end-to-end testing aplikasi web.",
+  "instructor": "Fahri Maulana",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Browser Automation", "Locator", "Mock API", "CI", "Report"]
+},
+{
+  "id": "cypress-testing",
+  "title": "Cypress Testing",
+  "description": "Testing frontend modern dengan Cypress.",
+  "instructor": "Fajar Nugroho",
+  "duration": "2 Minggu",
+  "level": "Pemula",
+  "lessons": ["Setup", "Test Case", "Mocking", "Assertion", "CI"]
+},
+{
+  "id": "web-rtc",
+  "title": "WebRTC Video Call",
+  "description": "Membangun fitur video call realtime di web.",
+  "instructor": "Nanda Pratama",
+  "duration": "4 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Peer Connection", "Media Stream", "Signaling", "STUN/TURN", "Deploy"]
+},
+{
+  "id": "elastic-search",
+  "title": "Elasticsearch Dasar",
+  "description": "Implementasi search engine dengan Elasticsearch.",
+  "instructor": "Dani Firmansyah",
+  "duration": "3 Minggu",
+  "level": "Menengah",
+  "lessons": ["Index", "Query DSL", "Aggregation", "Mapping", "Integration"]
+},
+{
+  "id": "kafka-stream",
+  "title": "Apache Kafka Stream",
+  "description": "Membangun sistem event-driven dengan Kafka.",
+  "instructor": "Yusuf Pratama",
+  "duration": "5 Minggu",
+  "level": "Lanjutan",
+  "lessons": ["Producer", "Consumer", "Broker", "Stream", "Scaling"]
+},
+{
+  "id": "fullstack-t3",
+  "title": "Fullstack T3 Stack",
+  "description": "Membangun aplikasi fullstack dengan T3 Stack.",
+  "instructor": "Fikri Hidayat",
+  "duration": "4 Minggu",
+  "level": "Menengah",
+  "lessons": ["Next.js", "tRPC", "Prisma", "Auth", "Deploy"]
+}
 
 ]
